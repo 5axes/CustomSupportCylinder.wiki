@@ -4,7 +4,7 @@
 - Click on the "Custom Supports Cylinder" button on the left toolbar
 - Change de value for the support *Size* in numeric input field in the tool panel if necessary
 
-![option](https://github.com/5axes/CustomSupportCylinder/images/option.jpg)
+![option](https://github.com/5axes/CustomSupportCylinder/tree/master/images/option.jpg)
 
 
 - Click anywhere on the model to place support cylinder there
