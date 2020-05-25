@@ -6,7 +6,6 @@
 
 ![option](https://github.com/5axes/CustomSupportCylinder/tree/master/images/option.jpg)
 
-
 - Click anywhere on the model to place support cylinder there
 - **Clicking existing support cylinder deletes it**
 
