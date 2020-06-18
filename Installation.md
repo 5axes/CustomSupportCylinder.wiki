@@ -1,5 +1,3 @@
-# Installation
-
 First, make sure your Cura version is 3.6 or newer. 
 
 ## Manual Install
