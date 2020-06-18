@@ -1,5 +1,4 @@
-# How to use it
-----
+
 - Load a model in Cura and select it
 - Click on the "Custom Supports Cylinder" button on the left toolbar
 - Change de value for the support *Size* in numeric input field in the tool panel if necessary
