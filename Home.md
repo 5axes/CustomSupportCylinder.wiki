@@ -1,6 +1,6 @@
 Welcome to the CustomSupportCylinder wiki!
 
-![Conical Support](https://github.com/5axes/CustomSupportCylinder/tree/master/images/conical_support.jpg)
+![Conical Support](https://github.com/5axes/CustomSupportCylinder/blob/master/images/conical_support.jpg)
 
 # Navigation
 * [How to use it](https://github.com/5axes/CustomSupportCylinder/wiki/How-to-use-it)
