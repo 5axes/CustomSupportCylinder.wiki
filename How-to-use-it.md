@@ -3,12 +3,14 @@
 - Click on the "Custom Supports Cylinder" button on the left toolbar
 - Change de value for the support *Size* in numeric input field in the tool panel if necessary
 
-![option](https://github.com/5axes/CustomSupportCylinder/blob/master/images/option.jpg)
+![option](https://github.com/5axes/CustomSupportCylinder/blob/master/images/option_n.jpg)
 
 - Click anywhere on the model to place support cylinder there
 - **Clicking existing support cylinder deletes it**
 
-* The length of the support is automaticaly set from the pick point to the construction plate of the printer.
+- **Clicking existing support cylinder + Ctrl** switch automaticaly to the Translate Tool to modify the position of the support.
+
+* The length of the support is automaticaly set from the pick point to the construction plate.
 
 - Before to slice your model, uncheck the "Generate Support" checkbox in the right panel **(if you want to use ONLY custom supports)**
 
