@@ -1,4 +1,4 @@
-Welcome to the CustomSupportCylinder wiki!
+Welcome to the Custom Support Cylinder wiki!
 
 ![Conical Support](https://github.com/5axes/CustomSupportCylinder/blob/master/images/conical_support.jpg)
 
