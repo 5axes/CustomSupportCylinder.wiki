@@ -9,6 +9,7 @@
 - **Clicking existing support cylinder deletes it**
 
 - **Clicking existing support cylinder + Ctrl** switch automaticaly to the Translate Tool to modify the position of the support.
+- **Clicking existing support cylinder + Shift** switch automaticaly to the Rotate Tool to modify the orientation of the support.
 
 * The length of the support is automaticaly set from the pick point to the construction plate.
 
