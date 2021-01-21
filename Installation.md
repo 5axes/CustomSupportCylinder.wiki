@@ -1,4 +1,4 @@
-First, make sure your Cura version is 3.6 or newer. 
+First, make sure your Cura version is 4.0 or newer. 
 
 ## Manual Install
 Download & extract the repository as ZIP or clone it. Copy the files/plugins/CustomSupportCylinder directory to:
