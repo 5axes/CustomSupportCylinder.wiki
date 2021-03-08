@@ -14,7 +14,8 @@ A freeform support starting form this point will be created.
 
 The Stl file used to define this support are stored in the [models] directory of the plugin. An [OpenScad File](https://github.com/5axes/CustomSupportCylinder/blob/master/models/custom.scad) is also present in this directory to customize your own file.
 
-- ![Cross](https://github.com/5axes/CustomSupportCylinder/blob/master/images/cross.jpg).
-- ![Secton](https://github.com/5axes/CustomSupportCylinder/blob/master/images/section.jpg).
-- ![Pilar](https://github.com/5axes/CustomSupportCylinder/blob/master/images/pilar.jpg).
-- ![Custom](https://github.com/5axes/CustomSupportCylinder/blob/master/images/custom.jpg).
+## Sub Custom type
+- Cross ![Cross](https://github.com/5axes/CustomSupportCylinder/blob/master/images/cross.jpg).
+- Section ![Section](https://github.com/5axes/CustomSupportCylinder/blob/master/images/section.jpg).
+- Pilar ![Pilar](https://github.com/5axes/CustomSupportCylinder/blob/master/images/pilar.jpg).
+- Custom ![Custom](https://github.com/5axes/CustomSupportCylinder/blob/master/images/custom.jpg).
