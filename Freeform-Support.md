@@ -1,1 +1,11 @@
-#FreeForm Support
+Support Style Freeform can be customized via your own STL geometry.
+
+![Freeform support](https://github.com/5axes/CustomSupportCylinder/blob/master/images/support.jpg)
+
+Select on points on the model
+
+A freeform support starting form this point will be created.
+
+![Freeform support](https://github.com/5axes/CustomSupportCylinder/blob/master/images/freeform_support.jpg)
+
+The Stl file used to define this support are stored in the [models] directory of the plugin. An OpenScad File is also present in this directory to customize your own file.
