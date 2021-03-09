@@ -25,5 +25,6 @@ The Stl files used to define these supports are stored in the [models] directory
 ## Sub Custom type
 - Cross ![Cross](https://github.com/5axes/CustomSupportCylinder/blob/master/images/cross.jpg).
 - Section ![Section](https://github.com/5axes/CustomSupportCylinder/blob/master/images/section.jpg).
-- Pilar ![Pilar](https://github.com/5axes/CustomSupportCylinder/blob/master/images/pillar.jpg).
+- Pillar ![Pilar](https://github.com/5axes/CustomSupportCylinder/blob/master/images/pillar.jpg).
+- Bridge ![Pilar](https://github.com/5axes/CustomSupportCylinder/blob/master/images/bridge.jpg).
 - Custom ![Custom](https://github.com/5axes/CustomSupportCylinder/blob/master/images/custom.jpg).
