@@ -21,7 +21,7 @@ Two checkbox option ara available (2.5.1).
 
 If both options are checked rotate the support by 270° (180°+90°) (Y- direction).
 
-The Stl file used to define this support are stored in the [models] directory of the plugin. An [OpenScad File](https://github.com/5axes/CustomSupportCylinder/blob/master/models/custom.scad) is also present in this directory to customize your own file.
+The Stl files used to define these supports are stored in the [models] directory of the plugin. An [OpenScad File](https://github.com/5axes/CustomSupportCylinder/blob/master/models/custom.scad) are also present in this directory to customize your own files.
 
 ## Sub Custom type
 - Cross ![Cross](https://github.com/5axes/CustomSupportCylinder/blob/master/images/cross.jpg).
