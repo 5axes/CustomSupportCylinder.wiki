@@ -1,4 +1,4 @@
-Support Style Freeform can be customized via [your own STL geometry](https://github.com/5axes/CustomSupportCylinder/blob/master/models/support.stl).
+Support Style Freeform can be customized via [your own STL geometry](https://github.com/5axes/CustomSupportCylinder/blob/master/models/custom.stl).
 
 - [Cross](https://github.com/5axes/CustomSupportCylinder/blob/master/models/cross.stl).
 - [Section](https://github.com/5axes/CustomSupportCylinder/blob/master/models/section.stl).
@@ -7,9 +7,7 @@ Support Style Freeform can be customized via [your own STL geometry](https://git
 - [Custom](https://github.com/5axes/CustomSupportCylinder/blob/master/models/custom.stl).
 
 
-Select on points on the model
-
-A freeform support starting form this point will be created.
+Select one points on the model. A freeform support starting form this point will be created.
 
 ![Freeform support](https://github.com/5axes/CustomSupportCylinder/blob/master/images/freeform_support.jpg)
 
@@ -20,7 +18,7 @@ Two checkbox option ara available (2.5.1).
 - Set on Y direction : Rotate the support by 90° (Y+ direction). 
 - Mirror support : Rotate the support by 180° (X- direction).
 
-If both options are checked rotate the support by 270° (180°+90°) (Y- direction).
+If both options are checked, rotate the support by 270° (180°+90°) (Y- direction).
 
 The Stl files used to define these supports are stored in the [models] directory of the plugin. An [OpenScad File](https://github.com/5axes/CustomSupportCylinder/blob/master/models/custom.scad) are also present in this directory to customize your own files.
 
