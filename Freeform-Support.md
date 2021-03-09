@@ -12,6 +12,15 @@ A freeform support starting form this point will be created.
 
 ![Freeform support](https://github.com/5axes/CustomSupportCylinder/blob/master/images/freeform_support.jpg)
 
+## Checkbox options
+
+Two checkbox option ara available (2.5.1). 
+
+- Set on Y direction : Rotate the support by 90° (Y+ direction). 
+- Mirror support : Rotate the support by 180° (X- direction).
+
+If both options are checked rotate the support by 270° (180°+90°) (Y- direction).
+
 The Stl file used to define this support are stored in the [models] directory of the plugin. An [OpenScad File](https://github.com/5axes/CustomSupportCylinder/blob/master/models/custom.scad) is also present in this directory to customize your own file.
 
 ## Sub Custom type
