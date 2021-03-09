@@ -1,7 +1,7 @@
 Support Style Freeform can be customized via [your own STL geometry](https://github.com/5axes/CustomSupportCylinder/blob/master/models/support.stl).
 
 - [Cross](https://github.com/5axes/CustomSupportCylinder/blob/master/models/cross.stl).
-- [Secton](https://github.com/5axes/CustomSupportCylinder/blob/master/models/section.stl).
+- [Section](https://github.com/5axes/CustomSupportCylinder/blob/master/models/section.stl).
 - [Pillar](https://github.com/5axes/CustomSupportCylinder/blob/master/models/pillar.stl).
 - [Bridge](https://github.com/5axes/CustomSupportCylinder/blob/master/models/bridge.stl).
 - [Custom](https://github.com/5axes/CustomSupportCylinder/blob/master/models/custom.stl).
