@@ -6,7 +6,7 @@ An abutment is the substructure at the ends of a bridge span supporting its supe
 
 ![Bridge Abutment](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Old_Town_Road_SIRT_SB_stair_jeh.jpg/399px-Old_Town_Road_SIRT_SB_stair_jeh.jpg)
 
-{align=center} *(image wikipedia)* 
+| *(image wikipedia)* 
 
 ## Sample of use
 Add support on the two side of a planar lithophane to support them
