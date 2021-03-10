@@ -4,7 +4,7 @@ Support Style Abutment mainly used for lithophane print style.
 
 An abutment is the substructure at the ends of a bridge span supporting its superstructure. Single-span bridges have abutments at each end which provide vertical and lateral support for the span, as well as acting as retaining walls to resist lateral movement of the earthen fill of the bridge approach.
 
-![Bridge Abutment](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Old_Town_Road_SIRT_SB_stair_jeh.jpg/399px-Old_Town_Road_SIRT_SB_stair_jeh.jpg]
+![Bridge Abutment](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Old_Town_Road_SIRT_SB_stair_jeh.jpg/399px-Old_Town_Road_SIRT_SB_stair_jeh.jpg)
 
 ## Sample of use
 Add support on the two side of a planar lithophane to support them
