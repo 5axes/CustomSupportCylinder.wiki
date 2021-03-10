@@ -34,7 +34,7 @@ The Stl files used to define these supports are stored in the [models] directory
 ### Arch Butress 
 ![Arch butress](https://github.com/5axes/CustomSupportCylinder/blob/master/images/arch-butress.jpg).
 
-![Arch butress on Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Arc.boutant.abbaye.aux.Hommes.png/117px-Arc.boutant.abbaye.aux.Hommes.png).
+![Arch butress on Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Arc.boutant.abbaye.aux.Hommes.png/399px-Arc.boutant.abbaye.aux.Hommes.png).
 
 ### Custom 
 ![Custom](https://github.com/5axes/CustomSupportCylinder/blob/master/images/custom.jpg).
