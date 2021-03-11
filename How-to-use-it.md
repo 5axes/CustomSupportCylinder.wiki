@@ -15,7 +15,7 @@
 
 - Before to slice your model, uncheck the "Generate Support" checkbox in the right panel **(if you want to use ONLY custom supports)**
 
-With the 3 buttons in the plugin windows, it's possible to switch the created geometry between a cylinder, a cubic or a custom support.
+With the 6 buttons in the plugin windows, it's possible to switch the created geometry between a cylinder, a tube, a cubic, a freeform or a custom support.
 
 >Note: it's easier to add/remove supports when you are in "Solid View" mode
 
