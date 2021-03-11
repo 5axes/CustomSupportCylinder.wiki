@@ -14,10 +14,10 @@ Select one points on the model. A freeform support starting form this point will
 
 ## Checkbox options
 
-Two checkbox option ara available (2.5.1). 
+Two checkboxes option are available (2.5.1). 
 
 - Set on Y direction : Rotate the support by 90° (Y+ direction). 
-- Mirror support : Rotate the support by 180° (X- direction).
+- Rotate 180°: Rotate the support by 180° (X- direction).
 
 If both options are checked, rotate the support by 270° (180°+90°) (Y- direction).
 
