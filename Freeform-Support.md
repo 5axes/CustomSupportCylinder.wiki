@@ -50,4 +50,5 @@ A Custom support with the *EveryWhere* option :
 ![Support Placement Every Where](https://github.com/5axes/CustomSupportCylinder/blob/master/images/SupportPlacementEveryWhere.jpg)
 
 A Custom support with the *Touching BuildPlate* option. Is this case the support is not complete :
-![Support Placement Touching Build Plate](https://github.com/5axes/CustomSupportCylinder/blob/master/images/SupportPlacementTouchingBuiltPlace.jpg)
+![Support Placement Touching Build Plate](https://github.com/5axes/CustomSupportCylinder/blob/master/images/SupportPlacementTouchingBuildPlate.jpg)
+
