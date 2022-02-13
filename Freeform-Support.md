@@ -44,7 +44,7 @@ The Stl files used to define these supports are stored in the [models] directory
 
 ### Dedicate settings for Custom support.
 
-In oder to get a complete support creation , the option ***Support placement*** must be set to *EveryWhere*. As this option is only available if the option ***Support Generation*** is **enabled**. Temporarily enable ***Generate Support***, enable the ***Support placement*** option, then disable back ***Support Generation**.
+In oder to get a complete support creation , the option ***Support placement*** must be set to *EveryWhere*. As this option is only available if the option ***Support Generation*** is **enabled**. Temporarily enable ***Generate Support***, enable the ***Support placement*** option, then disable back ***Support Generation***.
 
 A Custom support with the *EveryWhere* option :
 ![Support Placement Every Where](https://github.com/5axes/CustomSupportCylinder/blob/master/images/SupportPlacementEveryWhere.jpg)
