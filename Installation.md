@@ -1,6 +1,6 @@
 First, make sure your Cura version is 4.4 or newer. 
 
-# Manual Installation  (Cura 5.0) 
+## Manual Installation  (Cura 5.0) 
 
 Download the latest release from this [repository](https://github.com/5axes/CustomSupportCylinder/releases)
 
@@ -8,7 +8,7 @@ Drop the curapackage according to your Cura release in the 3d viewport in Cura a
 
 ![Manual Install](https://github.com/5axes/CustomSupportCylinder/blob/master/images/Restart.JPG)
 
-# Automatic installation for Cura 4.X
+## Automatic installation for Cura 4.X
 
 First, make sure your Cura version is 4.5 or newer. This plugin is now avalaible in the Cura marketplace. So you can install it automaticaly from this place:
 ![Automatic Install](https://github.com/5axes/CustomSupportCylinder/blob/master/images/MarketPlace.JPG)
