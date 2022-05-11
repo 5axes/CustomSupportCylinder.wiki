@@ -19,4 +19,9 @@ With the 6 buttons in the plugin windows, it's possible to switch the created ge
 
 >Note: it's easier to add/remove supports when you are in "Solid View" mode
 
+## Particular case of Custom Support 
+
 To create a custom support, you need to clic two points on the model.
+
+![Clic 2 points](https://github.com/5axes/CustomSupportCylinder/blob/master/images/Custom-Mode6.JPG)
+
