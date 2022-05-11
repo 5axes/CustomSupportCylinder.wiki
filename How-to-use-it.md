@@ -19,6 +19,24 @@ With the 6 buttons in the plugin windows, it's possible to switch the created ge
 
 >Note: it's easier to add/remove supports when you are in "Solid View" mode
 
+## FreeForm Support
+
+For the freeform support, select the shape of the FreeForm model in the Combobox
+
+![Select the Shape](https://github.com/5axes/CustomSupportCylinder/blob/master/images/FreeForm.JPG)
+
+You have the choice between : 
+	- cross
+	- section
+	- pillar
+	- bridge
+	- arch-buttress
+	- t-support
+	- custom
+
+
+![6 FreeFrom Support](https://github.com/5axes/CustomSupportCylinder/blob/master/images/FreeFormType.JPG)
+
 ## Particular case of Custom Support 
 
 To create a custom support, you need to clic two points on the model.
