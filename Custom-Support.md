@@ -11,6 +11,8 @@ A custom support starting form these points will be created.
 ![Custom support](https://github.com/5axes/CustomSupportCylinder/blob/master/images/result.jpg)
 
 
+## Max Size
+
 Max Size must be used with the Angle Parameter. If you specify a value for Angle this parameter will limit the size of your support to this dimension .
 
  
