@@ -21,7 +21,7 @@ With the 6 buttons in the plugin windows, it's possible to switch the created ge
 
 ## Common parameters : Size , Angle and Max Size
 
-## Max Size
+Size define the size of the support at the model height. You can use the Angle parameter to strengthen the supports by expanding them downwards.
 
 Max Size must be used with the Angle Parameter. If you specify a value for Angle this parameter will limit the size of your support to this dimension .
 
