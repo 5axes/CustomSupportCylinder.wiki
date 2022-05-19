@@ -1,7 +1,7 @@
 
 - Load a model in Cura and select it
 - Click on the "Custom Supports Cylinder" button on the left toolbar
-- Change de value for the support *Size* and *Angle* in numeric input fields in the tool panel if necessary
+- Change de value for the support *Size*, *Angle* and *Max Size* in numeric input fields in the tool panel if necessary
 
 ![option](https://github.com/5axes/CustomSupportCylinder/blob/master/images/option_n.jpg)
 
