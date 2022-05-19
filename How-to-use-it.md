@@ -19,6 +19,22 @@ With the 6 buttons in the plugin windows, it's possible to switch the created ge
 
 >Note: it's easier to add/remove supports when you are in "Solid View" mode
 
+## Common parameters : Size , Angle and Max Size
+
+## Max Size
+
+Max Size must be used with the Angle Parameter. If you specify a value for Angle this parameter will limit the size of your support to this dimension .
+
+ 
+Ie Max Size = 0 and Angle = 20°
+
+![Max Size 0 mm](https://github.com/5axes/CustomSupportCylinder/blob/master/images/max_size_0.jpg)
+
+A value of 30 mm will limite the diameter of the support.
+
+![Max Size 30 mm](https://github.com/5axes/CustomSupportCylinder/blob/master/images/max_size_30.jpg)
+
+
 ## FreeForm Support
 
 For the freeform support, select the shape of the FreeForm model in the Combobox
