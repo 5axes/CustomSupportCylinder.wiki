@@ -20,6 +20,6 @@ Ie Max Size = 0 and Angle = 20°
 
 ![Max Size 0 mm](https://github.com/5axes/CustomSupportCylinder/blob/master/images/max_size_0.jpg)
 
-A value of 30 mm will limite the diameter of the support.
+A value of 30 mm will limite the base width of the support.
 
 ![Max Size 30 mm](https://github.com/5axes/CustomSupportCylinder/blob/master/images/max_size_30.jpg)
