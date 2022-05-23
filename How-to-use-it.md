@@ -82,3 +82,6 @@ To create a custom support, you need to clic two points on the model.
 
 ![Clic 2 points](https://github.com/5axes/CustomSupportCylinder/blob/master/images/Custom-Mode6.JPG)
 
+
+![Freeform support](https://github.com/5axes/CustomSupportCylinder/blob/master/images/freeform.png)
+
