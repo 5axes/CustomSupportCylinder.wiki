@@ -34,6 +34,11 @@ A value of 30 mm will limite the diameter of the support.
 
 ![Max Size 30 mm](https://github.com/5axes/CustomSupportCylinder/blob/master/images/max_size_30.jpg)
 
+### Specific parameter : Internal diameter
+
+Internal diameter can be specified for 'Tube' Support. This value define the inner diameter of the support.
+
+![Internal diameter](https://github.com/5axes/CustomSupportCylinder/blob/master/images/internal_diameter.png)
 
 ## FreeForm Support
 
@@ -50,8 +55,26 @@ You have the choice between :
 	- t-support
 	- custom
 
-
 ![6 FreeFrom Support](https://github.com/5axes/CustomSupportCylinder/blob/master/images/FreeFormType.JPG)
+
+### Specific parameter : Y direction
+
+![Y direction](https://github.com/5axes/CustomSupportCylinder/blob/master/images/Y_direction.png)
+
+### Specific parameter : Rotate 180°
+
+![Rotate 180°](https://github.com/5axes/CustomSupportCylinder/blob/master/images/rotate_180.png)
+
+### Specific parameter : Scaling also in main directions
+
+The initial mode will only create a scale factor along the Z axis. The size of the base element is defined by the parameter : ***Size***.
+
+![Scaling only in Z direction](https://github.com/5axes/CustomSupportCylinder/blob/master/images/scaling_off.png)
+
+By activating the option ***Scaling also in main Directions*** the element will be scaled in all directions. When using this option, the ***Size*** parameter sets the minimum size of the element.
+
+![Scaling also in main directions](https://github.com/5axes/CustomSupportCylinder/blob/master/images/scaling_off.png)
+
 
 ## Particular case of Custom Support 
 
