@@ -59,7 +59,7 @@ You have the choice between :
 
 ### Specific parameter : Y direction
 
-![Y direction](https://github.com/5axes/CustomSupportCylinder/blob/master/images/Y_direction.png)
+![Y direction](https://github.com/5axes/CustomSupportCylinder/blob/master/images/y_direction.png)
 
 ### Specific parameter : Rotate 180°
 
