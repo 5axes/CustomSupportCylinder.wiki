@@ -10,16 +10,31 @@ Support Style Freeform can be customized via [your own STL geometry](https://git
 
 Select one points on the model. A freeform support starting form this point will be created.
 
-![Freeform support](https://github.com/5axes/CustomSupportCylinder/blob/master/images/freeform_support.jpg)
+![Freeform support](https://github.com/5axes/CustomSupportCylinder/blob/master/images/freeform_support_options.jpg)
 
 ## Checkbox options
 
-Two checkboxes option are available (2.5.1). 
+Four checkboxes option are available (2.7.1). 
 
 - Set on Y direction : Rotate the support by 90° (Y+ direction). 
 - Rotate 180°: Rotate the support by 180° (X- direction).
 
 If both options are checked, rotate the support by 270° (180°+90°) (Y- direction).
+
+- Auto Orientation: Calculate the orientation according to the Convex Hull Boundary of the selected model. In this case the option "Rotate 180°" is not visible.
+
+![Freeform support options](https://github.com/5axes/CustomSupportCylinder/blob/master/images/freeform_support_options_orientation.jpg)
+
+To run this option need to get the information concerning the adherence Convex Hull Boundary ( Area of the Skirt or the Brim) . So if this option is not active the plugin will change this parameter automaticaly. A message is displayed to inform of this modification.
+
+![Message Skirt Activation](https://github.com/5axes/CustomSupportCylinder/blob/master/images/message_skirt.jpg)
+
+In this case if you don't want to use a Brim or a Skirt , set back the Build plate Adhesion type to None after the support creation.
+
+
+
+- Scaling in main Directions : If checked Scale the model in All directions and not only on the Z Axis
+
 
 The Stl files used to define these supports are stored in the [models] directory of the plugin. An [OpenScad File](https://github.com/5axes/CustomSupportCylinder/blob/master/models/custom.scad) are also present in this directory to customize your own files.
 
